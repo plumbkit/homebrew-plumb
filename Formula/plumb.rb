@@ -5,21 +5,21 @@
 class Plumb < Formula
   desc "LSP-backed MCP server with crash-safe, concurrent writes for coding agents."
   homepage "https://github.com/plumbkit/plumb"
-  version "0.28.0"
+  version "0.30.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/plumbkit/plumb/releases/download/v0.28.0/plumb_0.28.0_darwin_amd64.tar.gz"
-      sha256 "5ee4d05446a6e16472f3eb32c2d94e140390012b86af702235fc7d9659b0bce3"
+      url "https://github.com/plumbkit/plumb/releases/download/v0.30.0/plumb_0.30.0_darwin_amd64.tar.gz"
+      sha256 "228478c1072ef1df5bf29d088c77d60ed1491aadab0f9d19e5eb5653b580968b"
 
       define_method(:install) do
         bin.install "plumb"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/plumbkit/plumb/releases/download/v0.28.0/plumb_0.28.0_darwin_arm64.tar.gz"
-      sha256 "a8e74281ff716bb9a6023547e10a453ed4c6fe97333f0c5befd7e81e9031749d"
+      url "https://github.com/plumbkit/plumb/releases/download/v0.30.0/plumb_0.30.0_darwin_arm64.tar.gz"
+      sha256 "b097b5e960b2f5932caf27e0b150cb83717e28068e6cee3a60b803904905079c"
 
       define_method(:install) do
         bin.install "plumb"
@@ -29,15 +29,15 @@ class Plumb < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/plumbkit/plumb/releases/download/v0.28.0/plumb_0.28.0_linux_amd64.tar.gz"
-      sha256 "ee411ddfbd3d4235f4b1537e07eeb31aed1d600249903515ae041e75898d55ca"
+      url "https://github.com/plumbkit/plumb/releases/download/v0.30.0/plumb_0.30.0_linux_amd64.tar.gz"
+      sha256 "b5e7415e9c69748c225943a4b9b897da51f07f901359befb6784706a505d6c85"
       define_method(:install) do
         bin.install "plumb"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/plumbkit/plumb/releases/download/v0.28.0/plumb_0.28.0_linux_arm64.tar.gz"
-      sha256 "a276708eaf87f26b6f38619309cb891a94ef5e4a097d72d42a44ba5d463a8c9a"
+      url "https://github.com/plumbkit/plumb/releases/download/v0.30.0/plumb_0.30.0_linux_arm64.tar.gz"
+      sha256 "1f98357dca2a112e217d33c31e1061dfc0308dc353ac58b406bfa4559025ae85"
       define_method(:install) do
         bin.install "plumb"
       end
