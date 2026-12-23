@@ -5,21 +5,21 @@
 class Plumb < Formula
   desc "LSP-backed MCP server with crash-safe, concurrent writes for coding agents."
   homepage "https://github.com/plumbkit/plumb"
-  version "0.41.1"
+  version "0.42.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/plumbkit/plumb/releases/download/v0.41.1/plumb_0.41.1_darwin_amd64.tar.gz"
-      sha256 "fe0a4802d103b91f405f787c01da8d79c45f63d23e8283a99ea14ffe06796ea0"
+      url "https://github.com/plumbkit/plumb/releases/download/v0.42.0/plumb_0.42.0_darwin_amd64.tar.gz"
+      sha256 "f27008c0754d66c8dfab40d79c65285b0266cd870189e649d74a467c56253ef1"
 
       define_method(:install) do
         bin.install "plumb"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/plumbkit/plumb/releases/download/v0.41.1/plumb_0.41.1_darwin_arm64.tar.gz"
-      sha256 "364b778630e2897116bcc3ad4018526b99b9c6a12623491e1a62a302f0da57e7"
+      url "https://github.com/plumbkit/plumb/releases/download/v0.42.0/plumb_0.42.0_darwin_arm64.tar.gz"
+      sha256 "696eb142e14444d26321a3dd998712214ae9100f02f36b2a66553efe2e82818c"
 
       define_method(:install) do
         bin.install "plumb"
@@ -29,15 +29,15 @@ class Plumb < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/plumbkit/plumb/releases/download/v0.41.1/plumb_0.41.1_linux_amd64.tar.gz"
-      sha256 "cf4501e70084a64f5fcd55c5df698292c0727ef09d789980b808f443c4f17e89"
+      url "https://github.com/plumbkit/plumb/releases/download/v0.42.0/plumb_0.42.0_linux_amd64.tar.gz"
+      sha256 "b5aa4846600efa4a003ea7913d1522e2891d92ce97b6777d431c6aa70ae4e20f"
       define_method(:install) do
         bin.install "plumb"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/plumbkit/plumb/releases/download/v0.41.1/plumb_0.41.1_linux_arm64.tar.gz"
-      sha256 "5612de98ea3131abe4a8ae882b6462bd667e9df2ad0f7d827308d3e3bc0764ac"
+      url "https://github.com/plumbkit/plumb/releases/download/v0.42.0/plumb_0.42.0_linux_arm64.tar.gz"
+      sha256 "43095a6ff5d49c1094a50d11f86bc1ce30c2b573fffd213e14ad6576c7b471c3"
       define_method(:install) do
         bin.install "plumb"
       end
@@ -45,7 +45,7 @@ class Plumb < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       plumb runs one background daemon per user. Record it, and connect your
       coding agent, in one step:
         plumb setup claude-code    # or codex, cursor, gemini, … (see `plumb setup --help`)
